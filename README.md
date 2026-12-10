@@ -10,7 +10,7 @@ and does not collect or transmit any data.
 
 ## Use it online
 
-- Primary: https://cxinyang.github.io/power-calculator/
+- Primary: https://www.power-calculator.com/
 - Mirror (Duke Statistical Science): https://www2.stat.duke.edu/~fl35/pspower.html
 
 ## Use it offline
